@@ -38,7 +38,7 @@ export default function Footer() {
           </a>
 
           <p className="mt-3 text-sm text-neutral-700 dark:text-neutral-400">
-            Compassionate behavioral health services for seniors and families.
+            Compassionate behavioral health services for adults, older adults, and their families.
           </p>
 
           <address

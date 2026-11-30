@@ -10,7 +10,7 @@ export default function TreatmentPrograms() {
       title: "Intensive Outpatient Program",
       href: "/treatment-programs/outpatient-program/",
       description:
-        "Structured therapy for adults and seniors needing support but not full hospitalization. Harmony Health’s IOP reduces isolation, maintains independence, and prevents hospital readmission.",
+        "Structured therapy for adults and older adults needing support but not full hospitalization. Harmony Health’s IOP reduces isolation, maintains independence, and prevents hospital readmission.",
     },
     {
       title: "Interdisciplinary Team",
