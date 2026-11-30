@@ -2,7 +2,7 @@
 // slash. Read by src/layouts/main.astro. Keep titles ≤ ~60 chars and
 // descriptions 120–160, and only use facts already on the page.
 export const DEFAULT_META = {
-  title: "Senior Psychiatric Care in Fort Worth, TX | Harmony Health",
+  title: "Adult & Older Adult Psychiatric Care in Fort Worth, TX",
   description:
     "Harmony Health is a psychiatric hospital in Fort Worth, TX caring for adults 45+, with inpatient and outpatient programs and a no-cost, confidential assessment.",
 };
@@ -11,7 +11,7 @@ export const PAGE_META: Record<string, { title: string; description: string }> =
   {
     "": DEFAULT_META,
     "/about-us": {
-      title: "About Harmony Health | Senior Psychiatric Care, Fort Worth",
+      title: "About Harmony Health | Adult & Older Adult Care, Fort Worth",
       description:
         "Learn about Harmony Health, a Fort Worth, TX psychiatric hospital helping adults 45+ and their families find safety, healing, and hope.",
     },
@@ -21,17 +21,17 @@ export const PAGE_META: Record<string, { title: string; description: string }> =
         "Harmony Health focuses on psychiatric care for older adults in Fort Worth, TX, supporting patients 45+ and their families through every step of treatment.",
     },
     "/treatment-programs": {
-      title: "Senior Treatment Programs | Harmony Health Fort Worth",
+      title: "Adult & Older Adult Treatment Programs | Fort Worth, TX",
       description:
         "Explore inpatient and outpatient psychiatric programs for adults 45+ at Harmony Health in Fort Worth, TX, delivered by an interdisciplinary care team.",
     },
     "/treatment-programs/inpatient-program": {
-      title: "Senior Inpatient Psychiatric Care in Fort Worth, TX",
+      title: "Adult & Older Adult Inpatient Psychiatric Care, Fort Worth",
       description:
         "Inpatient psychiatric care for adults 45+ at Harmony Health in Fort Worth, TX. Start with a no-cost, confidential assessment to find the right level of care.",
     },
     "/treatment-programs/outpatient-program": {
-      title: "Senior Outpatient Programs (PHP & IOP) | Fort Worth, TX",
+      title: "Adult & Older Adult PHP & IOP Programs | Fort Worth, TX",
       description:
         "Partial hospitalization (PHP) and intensive outpatient (IOP) programs for adults 45+ at Harmony Health in Fort Worth, TX, including a virtual IOP option.",
     },
@@ -41,7 +41,7 @@ export const PAGE_META: Record<string, { title: string; description: string }> =
         "Harmony Health's Fort Worth care team includes psychiatrists, nurse practitioners, nurses, social workers, psychologists, therapists, and pharmacists.",
     },
     "/referrals": {
-      title: "Make a Referral | Senior Psychiatric Care, Fort Worth",
+      title: "Make a Referral | Adult & Older Adult Care, Fort Worth",
       description:
         "Refer a patient 45+ to Harmony Health in Fort Worth, TX. See our referral process, who we serve, and how to reach our 24/7 intake team.",
     },
@@ -53,7 +53,7 @@ export const PAGE_META: Record<string, { title: string; description: string }> =
     "/patient-visitor-guide/preparing-your-stay": {
       title: "Preparing for Your Stay | Harmony Health Fort Worth",
       description:
-        "How to prepare for a stay at Harmony Health, a senior psychiatric hospital in Fort Worth, TX, including what to bring and what to expect on arrival.",
+        "How to prepare for a stay at Harmony Health in Fort Worth, TX, a psychiatric hospital for adults and older adults: what to bring and what to expect.",
     },
     "/patient-visitor-guide/during-your-stay": {
       title: "During Your Stay | Harmony Health Fort Worth",
@@ -73,17 +73,17 @@ export const PAGE_META: Record<string, { title: string; description: string }> =
     "/patient-visitor-guide/faqs": {
       title: "Frequently Asked Questions | Harmony Health Fort Worth",
       description:
-        "Answers to common questions from patients, families, and referral sources about senior psychiatric care at Harmony Health in Fort Worth, TX.",
+        "Answers to common questions from patients, families, and referral sources about adult and older-adult psychiatric care at Harmony Health, Fort Worth, TX.",
     },
     "/resources": {
       title: "Resources for Patients & Families | Harmony Health",
       description:
-        "Helpful resources for older adults and families navigating mental health care, from Harmony Health, a senior psychiatric hospital in Fort Worth, TX.",
+        "Helpful resources for adults, older adults, and families navigating mental health care, from Harmony Health, a psychiatric hospital in Fort Worth, TX.",
     },
     "/contact": {
       title: "Contact Harmony Health | Fort Worth, TX",
       description:
-        "Contact Harmony Health at 7001 Bryant Irvin Rd, Fort Worth, TX 76132. Call our team about senior psychiatric care, referrals, or a confidential assessment.",
+        "Contact Harmony Health at 7001 Bryant Irvin Rd, Fort Worth, TX 76132. Call about adult and older-adult psychiatric care, referrals, or an assessment.",
     },
     "/book": {
       title: "Request an Appointment | Harmony Health Fort Worth",
@@ -93,7 +93,7 @@ export const PAGE_META: Record<string, { title: string; description: string }> =
     "/brochure": {
       title: "Brochure | Harmony Health Fort Worth",
       description:
-        "View or download the Harmony Health brochure to learn about senior psychiatric care, programs, and services at our hospital in Fort Worth, TX.",
+        "View or download the Harmony Health brochure to learn about adult and older-adult psychiatric care, programs, and services in Fort Worth, TX.",
     },
     "/price-transparency": {
       title: "Price Transparency | Harmony Health Fort Worth",
@@ -103,6 +103,6 @@ export const PAGE_META: Record<string, { title: string; description: string }> =
     "/compliance": {
       title: "Compliance | Harmony Health Fort Worth",
       description:
-        "Compliance, patient rights, and regulatory notices for Harmony Health, a senior psychiatric hospital at 7001 Bryant Irvin Rd, Fort Worth, TX.",
+        "Compliance, patient rights, and regulatory notices for Harmony Health, an adult and older-adult psychiatric hospital at 7001 Bryant Irvin Rd, Fort Worth, TX.",
     },
   };

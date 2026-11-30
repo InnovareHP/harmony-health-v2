@@ -52,7 +52,7 @@ function ReferralHero() {
               id="referrals-title"
               className="text-3xl md:text-5xl font-bold mb-3 text-primary"
             >
-              Partnering with Providers to Support Seniors in Crisis
+              Partnering with Providers to Support Adults and Older Adults in Crisis
             </h1>
             <p className="text-lg max-w-2xl">
               Fast, compassionate admissions and clear communication—so your
