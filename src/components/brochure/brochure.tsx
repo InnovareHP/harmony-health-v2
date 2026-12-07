@@ -4,12 +4,12 @@ import { Button } from "@/components/ui/button";
 import { Download } from "lucide-react";
 
 const Brochure = () => {
-  const pdfUrl = "/file/HH Brochure.pdf"; // path inside /public
+  const pdfUrl = "/file/Harmony Health Brochure.pdf"; // path inside /public
 
   const handleDownload = () => {
     const link = document.createElement("a");
     link.href = pdfUrl;
-    link.download = "harmony_health.pdf";
+    link.download = "Harmony Health Brochure.pdf";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
