@@ -42,7 +42,7 @@ const PreparingYourStay = () => {
       <div className="w-full">
         <img
           src="/images/preparing-your-stay.jpg"
-          alt="Older adult patients being assisted outdoors"
+          alt="Senior patients being assisted outdoors"
           className="rounded-lg w-full h-auto object-cover"
         />
       </div>
