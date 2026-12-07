@@ -46,7 +46,7 @@ function HeroSection() {
         <div className="max-w-4xl">
           <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
             Compassionate Psychiatric Care for
-            <span className="text-primary"> Adults &amp; Older Adults</span>
+            <span className="text-primary"> Seniors</span>
           </h1>
           <p className="text-xl text-gray-200 mb-4 leading-relaxed">
             Helping older adults and their families find safety, healing, and
@@ -88,7 +88,7 @@ function ProgramsPreview() {
       image: "/images/inpatient-care.jpg",
       title: "Inpatient Care",
       href: "/treatment-programs/inpatient-program/",
-      desc: "Crisis stabilization and comprehensive psychiatric care with 24-hour medical support for adults and older adults in acute need.",
+      desc: "Crisis stabilization and comprehensive psychiatric care with 24-hour medical support for seniors in acute need.",
     },
     {
       image: "/images/outpatient-care.jpg",
@@ -191,7 +191,7 @@ function AboutCareSection() {
               width={1200}
               height={1200}
               loading="lazy"
-              alt="Healthcare team providing compassionate care to older adults"
+              alt="Healthcare team providing compassionate care to seniors"
               className="relative rounded-3xl shadow-2xl w-full h-auto"
             />
           </div>
@@ -206,7 +206,7 @@ function WhyChooseUs() {
   const features = [
     "Specialized in geriatric psychiatry — not just general mental health",
     // "Accredited and licensed to meet the highest standards of safety and quality",
-    "Expert interdisciplinary team of physicians, nurses, and therapists trained in older-adult care",
+    "Expert interdisciplinary team of physicians, nurses, and therapists trained in senior care",
     "Family involvement at every step of treatment",
     "Continuum of care to support patients and caregivers beyond hospitalization",
   ];

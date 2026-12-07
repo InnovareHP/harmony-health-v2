@@ -24,7 +24,7 @@ const InpatientPrograms = () => {
       <p className="text-gray-800 mb-4">
         Our adult inpatient treatment includes intensive medication management,
         medication education, and reality-based programming to enhance
-        self-awareness and improve mental wellness. Older adults are also welcome to
+        self-awareness and improve mental wellness. Seniors are also welcome to
         participate in any adult treatment program.
       </p>
 

@@ -24,7 +24,7 @@ const AboutUs = () => {
             Mission &amp; Values
           </h2>
           <p className="text-gray-800 leading-relaxed bg-background-secondary/20 p-6">
-            To provide expert, compassionate care for adults and older adults with psychiatric
+            To provide expert, compassionate care for seniors with psychiatric
             needs, treating both mind and body with dignity and respect. Our
             care is built on empathy, clinical excellence, and a commitment to
             whole-person wellness.
