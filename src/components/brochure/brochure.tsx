@@ -9,7 +9,7 @@ const Brochure = () => {
   const handleDownload = () => {
     const link = document.createElement("a");
     link.href = pdfUrl;
-    link.download = "HH Brochure.pdf";
+    link.download = "harmony_health.pdf";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
