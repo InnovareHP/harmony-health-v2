@@ -1,6 +1,7 @@
 ---
 import MainLayout from "../components/layout/MainLayout";
 import { DEFAULT_META, PAGE_META } from "../lib/seo";
+import { FAQ_SECTIONS } from "../components/patient-visitor-page/faq";
 import '../styles/global.css';
 
 const { pathname } = Astro.url;
@@ -21,6 +22,8 @@ const jsonLd = {
       "@type": ["Hospital", "MedicalOrganization"],
       "@id": orgId,
       name: "Harmony Health",
+      // Disambiguates from other "Harmony" healthcare brands in search/AI answers.
+      alternateName: "Harmony Health Fort Worth",
       url: "https://harmonyfortworth.com/",
       logo: "https://harmonyfortworth.com/images/harmony-health-logo.png",
       image: ogImage,
@@ -70,6 +73,22 @@ const jsonLd = {
         publisher: { "@id": orgId },
       },
     },
+    ...(routeKey === "/patient-visitor-guide/faqs"
+      ? [
+          {
+            "@type": "FAQPage",
+            "@id": `${canonical}#faq`,
+            url: canonical,
+            mainEntity: FAQ_SECTIONS.flatMap((s) => s.items)
+              .filter((i) => i.inSchema !== false)
+              .map((i) => ({
+                "@type": "Question",
+                name: i.q,
+                acceptedAnswer: { "@type": "Answer", text: i.a },
+              })),
+          },
+        ]
+      : []),
   ],
 };
 ---
