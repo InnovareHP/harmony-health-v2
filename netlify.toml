@@ -13,3 +13,9 @@
   command = "pnpm dev"
   targetPort = 4321
   port = 8888
+
+# Old brochure URL (renamed); keeps shared/indexed links working.
+[[redirects]]
+  from = "/file/HH Brochure.pdf"
+  to = "/file/Harmony%20Health%20Brochure.pdf"
+  status = 301
