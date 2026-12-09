@@ -30,7 +30,7 @@ const Brochure = () => {
           <iframe
             src={pdfUrl}
             className="w-full h-full"
-            title="Harmony Health Forthworth Brochure"
+            title="Harmony Health Brochure"
           />
         </div>
 
